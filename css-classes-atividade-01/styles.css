@@ -1,0 +1,37 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: green;
+    color: crimson;
+}
+
+.cabecalho {
+    background-color:#f5f5dc;
+    text-align: center;
+}
+
+.titulo {
+    color: blueviolet;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.subtitulo {
+    color: darkblue;
+}
+
+.conteudo > p  {
+    background-color: blanchedalmond;
+    color: #E4005A;
+    font-size: 42px;
+}
+
+.conteudo  p :nth-last-of-type(3){
+    font-size: 42px;
+    vertical-align: sub;
+    color: purple;
+    font-variant-position: sub;
+}
+
